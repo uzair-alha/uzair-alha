@@ -114,8 +114,8 @@
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=uzair-alha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0D12&title_color=38BDF8&icon_color=FF5A25&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uzair-alha&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0D12&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=uzair-alha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0D12&title_color=38BDF8&icon_color=FF5A25&text_color=E2E8F0&v=2" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uzair-alha&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0B0D12&title_color=38BDF8&text_color=E2E8F0&v=2" alt="Top Languages" />
 </div>
 
 <div align="center">

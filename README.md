@@ -19,6 +19,9 @@
   <a href="https://www.linkedin.com/in/thoha-uzair-al-hamdani">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://lintas-dingin.vercel.app">
+    <img src="https://img.shields.io/badge/Live%20Web-Lintas%20Dingin-0A2239?style=flat-square&logo=vercel&logoColor=white" alt="Lintas Dingin Live Web" />
+  </a>
   <a href="https://the-nail-palace.vercel.app">
     <img src="https://img.shields.io/badge/Live%20Web-The%20Nail%20Palace-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="The Nail Palace Live Web" />
   </a>
@@ -30,7 +33,7 @@
 
 ### 👨‍💻 About Me
 
-- 💻 **Full-stack web development** is my core — building real-world apps with **Next.js, React, TypeScript, Tailwind CSS, Express, Prisma, PostgreSQL, and Supabase**
+- 💻 **Full-stack web development** is my core, building real-world apps with **Next.js, React, TypeScript, Tailwind CSS, Express, Prisma, PostgreSQL, and Supabase**
 - 🦀 On the side, I **vibe-code lightweight Windows utilities** with **Rust, Win32, Direct2D/DirectWrite, and Windows OCR** (AI-assisted experiments)
 - 🎬 Exploring **AI-assisted tools & video automation** using **Remotion, FFmpeg, Whisper, and Google Gemini**
 
@@ -40,8 +43,9 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| **[Lintas Dingin](https://lintas-dingin.vercel.app)**<br />[Live Web](https://lintas-dingin.vercel.app) · [Repo](https://github.com/uzair-alha/lintas-dingin) | Full-stack B2B cold-chain logistics platform with a company profile, quote persistence, PIN-protected dispatch dashboard (fleet maintenance locking, driver scheduling, live operational analytics), and per-shipment private client tracking portal with temperature trend curves. | `Next.js` `React 19` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL` `RLS` |
 | **[Instant Screen Translator (IST)](https://github.com/uzair-alha/instant-screen-translator)** | Lightweight, zero-clutter Windows screen translator inspired by *Circle to Search*. Lives in the system tray with `Alt+T` global hotkey, OCR, in-place rendering, romanization, TTS, and optional Gemini slang mode. | `Rust` `Win32` `Direct2D` `Windows.Media.Ocr` `Gemini API` |
-| **[The Nail Palace](https://the-nail-palace.vercel.app)**<br />[Live Web](https://the-nail-palace.vercel.app) · [Repo](https://github.com/ariefdrm/nail-art-frontend-app) | **Asah 2026 Capstone Project (Team A26-CS032)** — Self-service online reservation web app, admin dashboard, and AI assistant for a nail art studio in Jambi. Contributed as **AI Full-Stack Developer**. | `React 19` `TanStack Start` `TypeScript` `Tailwind CSS` `Express` `Prisma` `PostgreSQL` `FastAPI` |
+| **[The Nail Palace](https://the-nail-palace.vercel.app)**<br />[Live Web](https://the-nail-palace.vercel.app) · [Repo](https://github.com/ariefdrm/nail-art-frontend-app) | **Asah 2026 Capstone Project (Team A26-CS032):** Self-service online reservation web app, admin dashboard, and AI assistant for a nail art studio in Jambi. Contributed as **AI Full-Stack Developer**. | `React 19` `TanStack Start` `TypeScript` `Tailwind CSS` `Express` `Prisma` `PostgreSQL` `FastAPI` |
 
 ---
 
